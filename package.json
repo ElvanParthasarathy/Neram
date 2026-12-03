@@ -7,5 +7,27 @@
     "react-icons": "^5.5.0",
     "react-router-dom": "^7.13.0",
     "sharp": "^0.34.5"
-  }
+  },
+  "name": "neram-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Full-stack Neram academic portal monorepo (React web app, Android Compose app, Firebase backend).",
+  "license": "MIT",
+  "author": {
+    "name": "Elvan Parthasarathy",
+    "email": "elvanpartha@gmail.com",
+    "url": "https://elvannavil.vercel.app"
+  },
+  "homepage": "https://neram.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ElvanParthasarathy/Neram.git"
+  },
+  "keywords": [
+    "academic-portal",
+    "react",
+    "kotlin",
+    "firebase",
+    "neram"
+  ]
 }
