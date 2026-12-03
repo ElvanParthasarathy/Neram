@@ -41,7 +41,7 @@
     "vite": "^7.2.4"
   },
   "description": "Neram web client for students, faculty, and administrators.",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "author": {
     "name": "Elvan Parthasarathy",
     "email": "elvanpartha@gmail.com",

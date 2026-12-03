@@ -12,7 +12,7 @@
   "private": true,
   "version": "1.0.0",
   "description": "Full-stack Neram academic portal monorepo (React web app, Android Compose app, Firebase backend).",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "author": {
     "name": "Elvan Parthasarathy",
     "email": "elvanpartha@gmail.com",
